@@ -31,3 +31,4 @@
   * Поддержка
 
 [Выполнено согласно с задачей 1](https://github.com/DINI513/Research/issues/1)
+#1
