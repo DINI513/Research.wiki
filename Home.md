@@ -30,4 +30,4 @@
   * Тестировщик
   * Поддержка
 
-Выполнено согласно с https://github.com/DINI513/Research/issues/1
+[Выполнено согласно с задачей 1](https://github.com/DINI513/Research/issues/1)
